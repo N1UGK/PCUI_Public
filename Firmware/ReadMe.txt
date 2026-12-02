@@ -8,7 +8,7 @@ The PCUI will decrypt the firmware file, verify the signature, and if it passes,
 
 Note that the PCUI bootloader is different from the Pico bootloader - if you use the bootsel button on the pico to get into the bootloader and drag and drop the PCUI firmware, it will be rejected as the Pico's bootloader cannot decrypt the firmware image.  You can easily determine which bootloader you are in by looking at the directory contents of the USB drive which appears on your computer.  If you see PCUI.txt, then you are in the PCUI's bootloader.  If you see another *UF2.txt file, then you are in the Pico's bootloader.
 
-Test Build - PCUI_V1.16_B2406 - Use only if you don't mind bugs!  Otherwise, wait until the next official build number
+Test Build - PCUI_V1.16_B2415 - Use only if you don't mind bugs!  Otherwise, wait until the next official build number
 which indicates an official release.
 
 Fixed self-test mode, pin 1 issue toggling between good and fail.
@@ -30,6 +30,7 @@ Fixed OLED bootup/init process (pixels on lower right corner of screen).
 Added BOOTSEL option in settings for updating the bootloader.
 Added "Flashing App" notice in bootloader.
 Added I2C stress test in the self-test routine. 
+Added Font A and Font B choice for ESC/POS models - this allows for a slightly smaller font for more precise scaling, i.e. 2X for Sharp CE-126P compatibles.
 
 Backlog - Sharp Plotter Emulation
 
