@@ -1,0 +1,10 @@
+PCUI-PACKAGE/1
+id=mazegen
+model=sharp-pcg850
+title=MazeGen
+version=1.0.0
+author=N1UGK
+description=Maze Generator BASIC program for PC-G850.
+readme=ReadMe.txt
+file=BASIC_TXT|MAZEGEN.TXT
+file=BASIC_BIN|MAZEGEN.bin

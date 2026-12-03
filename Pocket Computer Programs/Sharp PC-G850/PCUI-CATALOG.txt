@@ -1,0 +1,4 @@
+PCUI-CATALOG/1
+package|banner|Banner|1.0.0|N1UGK|Banner BASIC text program for PC-G850.|Banner/PCUI-PACKAGE.txt
+package|mazegen|MazeGen|1.0.0|N1UGK|Maze Generator BASIC program for PC-G850.|MazeGen/PCUI-PACKAGE.txt
+

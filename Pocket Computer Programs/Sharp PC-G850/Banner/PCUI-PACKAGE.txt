@@ -1,0 +1,10 @@
+PCUI-PACKAGE/1
+id=banner
+model=sharp-pcg850
+title=Banner
+version=1.0.0
+author=N1UGK
+description=Banner BASIC text program for PC-G850.
+readme=ReadMe.txt
+file=BASIC_TXT|BANNER.TXT
+file=BASIC_BIN|BANNER.bin
