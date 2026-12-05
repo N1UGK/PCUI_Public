@@ -39,7 +39,7 @@ The following models are currently supported with more models in progress:
 + Sharp	Newer 11-pin “CE-126P” Compatibles
   + PC-1401, PC-1403*, PC-1421, PC-1430, PC-1450, EL-5500, EL-5500 II, EL-5500III*, PC-G850S*
 + Casio	12-pin PB-100 Series FP-12(S) Compatibles
-  + PB-100, PB-110, PB-120, PB-200, PB-400, PB-410*, FX-700P, FX-710P, Tandy PC-4 Version B*, TRS-80 PC-4 Version A*
+  + PB-100, PB-110, PB-120, PB-200, PB-400, PB-410*, FX-700P, FX-710P, FX-730P*, Tandy PC-4 Version B*, TRS-80 PC-4 Version A*
 + Casio	12-pin FX “Clamshell” Series
   + FX-770P, FX-780P, FX-781P, FX-785P, FX-790P, FX-791P, FX-795P, Tandy PC-5*, Tandy PC-6*
 + Casio	15-pin “FA-10” Compatibles
