@@ -1,10 +1,10 @@
 PCUI-PACKAGE/1
-id=banner
+id=calendar-print
 model=sharp-pc1245
-title=CalPrnt
+title=Calendar Print
 version=1.0.0
 author=N1UGK
-description=Prints a calendar for a given year and month.  Modified from an original version from benryves.com
+description=Prints a calendar; adapted from benryves.com.
 readme=ReadMe.txt
 file=BASIC_BIN|CALPRNT.bin
 file=BASIC_TXT|CALPRNT.txt

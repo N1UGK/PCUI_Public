@@ -1,4 +1,4 @@
 PCUI-CATALOG/1
 package|banner|Banner|1.0.0|N1UGK|Banner program for PC-1245 with binary and text variants.|Banner/PCUI-PACKAGE.txt
 package|plotter-test-programs|Plotter Test Programs|1.0.0|N1UGK|PC-1245 plotter test program for PCUI plotter emulation.|Plotter Test Programs/PCUI-PACKAGE.txt
-package|calendar-print|Calendar Print|1.0.0|N1UGK|Prints a calendar for a given year and month.  Modified from an original version from benryves.com|Calendar Print/PCUI-PACKAGE.txt
+package|calendar-print|Calendar Print|1.0.0|N1UGK|Prints a calendar; adapted from benryves.com.|Calendar Print/PCUI-PACKAGE.txt
