@@ -8,7 +8,7 @@ The PCUI will decrypt the firmware file, verify the signature, and if it passes,
 
 Note that the PCUI bootloader is different from the Pico bootloader - if you use the bootsel button on the pico to get into the bootloader and drag and drop the PCUI firmware, it will be rejected as the Pico's bootloader cannot decrypt the firmware image.  You can easily determine which bootloader you are in by looking at the directory contents of the USB drive which appears on your computer.  If you see PCUI.txt, then you are in the PCUI's bootloader.  If you see another *UF2.txt file, then you are in the Pico's bootloader.
 
-Test Build - PCUI_V1.16_B2474 - Use only if you don't mind bugs!  Otherwise, wait until the next official build number
+Test Build - PCUI_V1.16_B2511 - Use only if you don't mind bugs!  Otherwise, wait until the next official build number
 which indicates an official release.
 
 Fixed self-test mode, pin 1 issue toggling between good and fail.
@@ -34,6 +34,8 @@ Added Font A and Font B choice for ESC/POS models - this allows for a slightly s
 Added Sharp PC-G850 support (tape and printer, CE-126P mode)
 Fixed RX/TX LEDs - swapped definition so that labels match PCUI perspective not pocket computer perspective.
 Fixed issue when saving from tape, Sharp PC-1245 mode.  Save cut off prematurely.
+Added new self-test for RS-232 flow control.
+Added PC-1251 SIO support for serial and keyboard routines
 
 Backlog - Sharp Plotter Emulation
 
