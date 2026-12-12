@@ -31,7 +31,7 @@ Added BOOTSEL option in settings for updating the bootloader.
 Added "Flashing App" notice in bootloader.
 Added I2C stress test in the self-test routine. 
 Added Font A and Font B choice for ESC/POS models - this allows for a slightly smaller font for more precise scaling, i.e. 2X for Sharp CE-126P compatibles.
-Added Sharp PC-G850 support (tape and printer, CE-126P mode)
+Added Sharp PC-G850 support (tape and printer, CE-126P mode and SIO mode)
 Fixed RX/TX LEDs - swapped definition so that labels match PCUI perspective not pocket computer perspective.
 Fixed issue when saving from tape, Sharp PC-1245 mode.  Save cut off prematurely.
 Added new self-test for RS-232 flow control.
