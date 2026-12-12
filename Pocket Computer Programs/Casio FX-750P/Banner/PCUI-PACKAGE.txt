@@ -1,0 +1,10 @@
+PCUI-PACKAGE/1
+id=banner
+model=casio-fx750p
+title=Banner
+version=1.0.0
+author=N1UGK
+description=Print large text banners on the FX-750P.
+readme=ReadMe.txt
+file=BASIC_BIN|BANNER.BIN
+file=BASIC_TXT|BANNER.TXT

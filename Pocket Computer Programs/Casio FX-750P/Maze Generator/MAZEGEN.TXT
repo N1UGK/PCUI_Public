@@ -1,0 +1,47 @@
+10 CLEAR : W = 19 : H = 19 : DIM C!(W-1,H-1) : DIM N!(3,1) 
+20 DIM A!(W*H*0.5) : DIM B!(W*H*0.5)
+30 W = W - (W MOD 2) + 1
+40 H = H - (H MOD 2) + 1
+80 C!(1,0) = 1
+100 Y = ROUND(RND * (H-2),-1) + 1
+110 IF Y MOD 2 = 0 THEN 100
+120 X = ROUND(RND * (W-2),-1) + 1
+130 IF X MOD 2 = 0 THEN 120 
+140 C!(X,Y) = 1
+150 A!(S) = INT(X) : B!(S) = INT(Y) : S = S + 1 
+160 GOTO 210
+200 IF S = 0 THEN 580
+205 PRINT CHR$(236); : S = S - 1 : X = ROUND(A!(S),-1) : Y = ROUND(B!(S),-1)
+210 GOSUB 1000
+500 IF D = 0 THEN 200
+530 Z = ROUND(RND*(D-1),-1) : PRINT CHR$(237);
+540 L = ROUND(N!(Z,0),-1) : M = ROUND(N!(Z,1),-1) : A!(S) = L : B!(S) = M : S = S + 1
+550 C!(L,M) = 1
+560 C!((L+X)/2,(M+Y)/2) = 1
+570 X = L : Y = M : GOTO 210
+580 C!(W-2,H-1) = 1 : C!(W-2,H-2) = 1
+590 BEEP 
+610 GOSUB 3000
+620 END
+1000 D = 0 : G = Y + 2 : I = Y - 2 : E = X + 2 : F = X - 2
+1010 IF I <= 0 THEN 1030 
+1015 IF C!(X,I) = 1 THEN 1030
+1020 N!(D,0) = X : N!(D,1) = I : D = D + 1
+1030 IF G >= H - 1 THEN 1050
+1035 IF C!(X,G) = 1 THEN 1050
+1040 N!(D,0) = X : N!(D,1) = G : D = D + 1
+1050 IF F <= 0 THEN 1070 
+1055 IF C!(F,Y) = 1 THEN 1070
+1060 N!(D,0) = F : N!(D,1) = Y : D = D + 1
+1070 IF E >= W - 1 THEN 1090
+1075 IF C!(E,Y) = 1 THEN 1090
+1080 N!(D,0) = E : N!(D,1) = Y : D = D + 1
+1090 RETURN
+3000 FOR Y = 0 TO H - 1
+3010 FOR X = 0 TO W - 1
+3020 IF ROUND(C!(X,Y),-1) = 0 THEN LPRINT CHR$(135); ELSE LPRINT " ";
+3040 NEXT X
+3050 LPRINT ""
+3060 NEXT Y
+3070 LPRINT "" : LPRINT "" : LPRINT ""
+3080 RETURN

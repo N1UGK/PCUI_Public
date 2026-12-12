@@ -6,4 +6,5 @@ version=1.0.0
 author=N1UGK
 description=Maze generator program for FX-750P.
 readme=ReadMe.txt
-file=BASIC_BIN|MAZEGEN.bin
+file=BASIC_BIN|MAZEGEN.BIN
+file=BASIC_TXT|MAZEGEN.TXT

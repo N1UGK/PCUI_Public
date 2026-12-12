@@ -1,2 +1,3 @@
 PCUI-CATALOG/1
+package|banner|Banner|1.0.0|N1UGK|Print large text banners on the FX-750P.|Banner/PCUI-PACKAGE.txt
 package|maze-generator|Maze Generator|1.0.0|N1UGK|Maze generator program for FX-750P.|Maze Generator/PCUI-PACKAGE.txt
