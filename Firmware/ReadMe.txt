@@ -8,7 +8,7 @@ The PCUI will decrypt the firmware file, verify the signature, and if it passes,
 
 Note that the PCUI bootloader is different from the Pico bootloader - if you use the bootsel button on the pico to get into the bootloader and drag and drop the PCUI firmware, it will be rejected as the Pico's bootloader cannot decrypt the firmware image.  You can easily determine which bootloader you are in by looking at the directory contents of the USB drive which appears on your computer.  If you see PCUI.txt, then you are in the PCUI's bootloader.  If you see another *UF2.txt file, then you are in the Pico's bootloader.
 
-Test Build - PCUI_V1.16_B2712 - Use only if you don't mind bugs!  Otherwise, wait until the next official build number
+Test Build - PCUI_V1.16_B2714 - Use only if you don't mind bugs!  Otherwise, wait until the next official build number
 which indicates an official release.
 
 Fixed self-test mode, pin 1 issue toggling between good and fail.
